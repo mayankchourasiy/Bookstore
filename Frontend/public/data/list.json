@@ -1,0 +1,96 @@
+[
+    {
+        "id": 1,
+        "name":"Story Book",
+        "title": "lorem, ipsum dolor sit amet consectet is good for knowledge",
+        "price":"0",
+        "category":"Free",
+        "image":"https://t3.ftcdn.net/jpg/15/83/16/36/360_F_1583163658_lro2KN3mPKByb4ZQRAtAHlxrx5ySDFu3.jpg"
+    },
+
+     {
+        "id": 2,
+        "name":"Ai Book",
+        "title": "lorem, ipsum dolor sit amet consectet is good for knowledge",
+        "price":30,
+        "category":"AI",
+        "image":"https://t3.ftcdn.net/jpg/15/83/16/36/360_F_1583163658_lro2KN3mPKByb4ZQRAtAHlxrx5ySDFu3.jpg"
+    },
+
+     {
+        "id": 3,
+        "name":"Horror Book",
+        "title": "lorem, ipsum dolor sit amet consectet is good for knowledge",
+        "price":50,
+        "category":"Horror",
+        "image":"https://t3.ftcdn.net/jpg/15/83/16/36/360_F_1583163658_lro2KN3mPKByb4ZQRAtAHlxrx5ySDFu3.jpg"
+    },
+
+     {
+        "id": 4,
+        "name":"Food Book",
+        "title": "lorem, ipsum dolor sit amet consectet is good for knowledge",
+        "price":10,
+        "category":"Food",
+        "image":"https://t3.ftcdn.net/jpg/15/83/16/36/360_F_1583163658_lro2KN3mPKByb4ZQRAtAHlxrx5ySDFu3.jpg"
+    },
+
+
+     {
+        "id": 5,
+        "name":"Jokes Book",
+        "title": "lorem, ipsum dolor sit amet consectet is good for knowledge",
+        "price":25,
+        "category":"Funny",
+        "image":"https://t3.ftcdn.net/jpg/15/83/16/36/360_F_1583163658_lro2KN3mPKByb4ZQRAtAHlxrx5ySDFu3.jpg"
+    },
+
+
+     {
+        "id": 6,
+        "name":"Story Book",
+        "title": "lorem, ipsum dolor sit amet consectet is good for knowledge",
+        "price":"0",
+        "category":"Free",
+        "image":"https://t3.ftcdn.net/jpg/15/83/16/36/360_F_1583163658_lro2KN3mPKByb4ZQRAtAHlxrx5ySDFu3.jpg"
+    },
+
+
+     {
+        "id": 7,
+        "name":"Story Book",
+        "title": "lorem, ipsum dolor sit amet consectet is good for knowledge",
+        "price":"0",
+        "category":"Free",
+        "image":"https://t3.ftcdn.net/jpg/15/83/16/36/360_F_1583163658_lro2KN3mPKByb4ZQRAtAHlxrx5ySDFu3.jpg"
+    },
+
+
+     {
+        "id": 8,
+        "name":"Story Book",
+        "title": "lorem, ipsum dolor sit amet consectet is good for knowledge",
+        "price":"0",
+        "category":"Free",
+        "image":"https://t3.ftcdn.net/jpg/15/83/16/36/360_F_1583163658_lro2KN3mPKByb4ZQRAtAHlxrx5ySDFu3.jpg"
+    },
+
+     {
+        "id": 9,
+        "name":"Story Book",
+        "title": "lorem, ipsum dolor sit amet consectet is good for knowledge",
+        "price":"0",
+        "category":"Free",
+        "image":"https://t3.ftcdn.net/jpg/15/83/16/36/360_F_1583163658_lro2KN3mPKByb4ZQRAtAHlxrx5ySDFu3.jpg"
+    },
+
+
+     {
+        "id": 10,
+        "name":"Story Book",
+        "title": "lorem, ipsum dolor sit amet consectet is good for knowledge",
+        "price":"0",
+        "category":"Free",
+        "image":"https://t3.ftcdn.net/jpg/15/83/16/36/360_F_1583163658_lro2KN3mPKByb4ZQRAtAHlxrx5ySDFu3.jpg"
+    }
+]
